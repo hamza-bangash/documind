@@ -1,12 +1,29 @@
-qdrant-client
-sentence-transformers
-pymupdf
-langchain-text-splitters
-openai
-python-dotenv
-fastapi
-uvicorn
-beautifulsoup4
-requests
-rank-bm25
+# Vector Store
+qdrant-client==1.9.1
 
+# Embeddings
+sentence-transformers==3.0.1
+
+# Document Parsing
+pymupdf==1.24.5
+
+# Chunking
+langchain-text-splitters==0.2.2
+
+# Web Scraping
+beautifulsoup4==4.12.3
+requests==2.32.3
+
+# Sparse Retrieval
+rank-bm25==0.2.2
+
+# LLM
+openai==1.35.0
+
+# API
+fastapi==0.111.0
+uvicorn==0.30.1
+
+# Utils
+python-dotenv==1.0.1
+tqdm==4.66.4
